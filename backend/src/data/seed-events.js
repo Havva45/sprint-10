@@ -3,7 +3,7 @@ export const seedEvents = [
     title: "Isparta'da Yenilenebilir Enerji Semineri",
     category: "Seminer",
     capacity: 120,
-    date: "2026-11-18",
+    date: "18-11-2026",
     time: "14:00",
     location: "Mühendislik Fakültesi Konferans Salonu",
     description:
@@ -13,7 +13,7 @@ export const seedEvents = [
     title: "Gül Hasadı Fotoğrafçılık Atölyesi",
     category: "Atölye",
     capacity: 25,
-    date: "2026-11-21",
+    date: "21-11-2026",
     time: "10:30",
     location: "Lütfü Çakmakçı Kültür Merkezi",
     description:
@@ -23,7 +23,7 @@ export const seedEvents = [
     title: "SDÜ Mezunları Yazılım Sektörünü Anlatıyor",
     category: "Söyleşi",
     capacity: 60,
-    date: "2026-11-26",
+    date: "26-11-2026",
     time: "16:00",
     location: "E-8",
     description:
@@ -33,7 +33,7 @@ export const seedEvents = [
     title: "Davraz Kodlama Kampı Yarışması",
     category: "Yarışma",
     capacity: 90,
-    date: "2026-12-03",
+    date: "03-12-2026",
     time: "09:00",
     location: "Prof. Dr. Hasan Gürbüz Bilgi Merkezi",
     description:
@@ -43,7 +43,7 @@ export const seedEvents = [
     title: "Python ile Veri Analizine Giriş",
     category: "Atölye",
     capacity: 30,
-    date: "2026-12-08",
+    date: "08-12-2026",
     time: "13:30",
     location: "Teknoloji Fakültesi Bilgisayar Laboratuvarı",
     description:
@@ -53,7 +53,7 @@ export const seedEvents = [
     title: "Siber Zorbalık ve Dijital Güvenlik Semineri",
     category: "Seminer",
     capacity: 100,
-    date: "2026-12-15",
+    date: "15-12-2026",
     time: "11:00",
     location: "Rektörlük Konferans Salonu",
     description:
