@@ -7,14 +7,18 @@ import {
   getUpcomingEvents,
   updateEvent,
 } from "../controllers/event-controller.js";
+import { auth } from "../middleware/auth.js";
 
 const router = Router();
 
+// okuma serbest: token istemez
 router.get("/", getEvents);
 router.get("/upcoming", getUpcomingEvents); // /:id'den önce: yoksa "upcoming" id sanılır
 router.get("/:id", getEventById);
-router.post("/", createEvent);
-router.patch("/:id", updateEvent);
-router.delete("/:id", deleteEvent);
+
+// yazma korumalı: önce auth, sonra controller
+router.post("/", auth, createEvent);
+router.patch("/:id", auth, updateEvent);
+router.delete("/:id", auth, deleteEvent);
 
 export default router;
